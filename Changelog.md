@@ -1,3 +1,6 @@
+## 1.14.3 - 2026-11-29
+- Fix V14 chat card publicity (rollMode was renamed to mode and I didn't notice til now)
+
 ## 1.14.1 - 2026-11-12
 - Skip short-lived effects in combat... but there's a setting that enables them
 
