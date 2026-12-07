@@ -40,6 +40,10 @@
         "choice_only_unidentified": "Seulement les effets secrets (non identifiés)",
         "choice_disabled": "Désactivé"
       },
+      "notifications-for-expired-effects-1-round": {
+        "name": "Notifier même pour les effets d'un seul round",
+        "hint": "Si les notifications ci-dessus sont activées, elles se déclenchent même pour les effets brefs d'un seul round. (Peut être envahissant)"
+      },
       "notifications-sound-for-expired-effects": {
         "name": "Son de notification pour les évènements expirés",
         "hint": "Joue un son lorsqu'un effet expire et que les notifications sont activées."
