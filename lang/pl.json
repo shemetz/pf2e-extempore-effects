@@ -3,39 +3,39 @@
     "hiddenFromPlayerText": "Ukryte przed graczem?",
     "openSheetInstructionShift": "[Shift + lewy przycisk myszy] Otwórz kartę",
     "openSheetInstructionCtrl": "[Ctrl + lewy przycisk myszy] Otwórz kartę",
-    "contextMenuExtemporeEffect": "Efekt improwizacyjny",
+    "contextMenuExtemporeEffect": "Efekt improwizowany",
     "contextMenuApplyEffect": "Zastosuj efekt",
-    "addedPrefixToExpendedEffectName": "Wydano:",
+    "addedPrefixToExpendedEffectName": "Zużyto: ",
     "addedPrefixToEffectName": "Efekt: ",
     "addedPrefixToEffectDescription": "<h2>(Wygenerowany efekt)</h2>\n",
     "addedPrefixWithOriginToEffectDescription": "<h2>(Efekt wygenerowany z {ORIGIN})</h2>\n",
     "effectForRecharge": "Doładowanie",
-    "nameOfQuickUntitledEffect": "Quick_untitled_effect",
+    "nameOfQuickUntitledEffect": "Szybki_efekt_bez_nazwy",
     "stageN": "Etap {n}",
     "descriptionOfQuickUntitledEffect": "<h2>(Wygenerowany efekt)</h2>\nNapisz tutaj, co tylko chcesz!",
     "settings": {
       "randomize-image-if-default": {
-        "name": "Preferuj losowe obrazy zamiast domyślnych obrazów",
-        "hint": "Domyślnie true. Podczas tworzenia efektu na podstawie wiadomości, która zawiera element, ale nie zawiera aktora (lub zawiera aktora z domyślną grafiką), a element ten ma domyślną grafikę, wybierz losowy kolorowy obraz efektu."
+        "name": "Używaj losowych grafik zamiast domyślnych",
+        "hint": "Domyślnie włączone. Jeśli tworzysz efekt z wiadomości dotyczącej przedmiotu z domyślną grafiką, moduł wybierze losową kolorową ikonę efektu,\n    o ile wiadomość nie ma przypisanego aktora lub aktor również ma domyślną grafikę."
       },
       "hidden-by-default": {
         "name": "Domyślnie twórz niezidentyfikowane efekty",
-        "hint": "Domyślnie false. Podczas tworzenia efektu z modułem jako MG nie będzie on domyślnie ustawiony jako „niezidentyfikowany” (tajny). Przytrzymanie przycisku Ctrl/Alt podczas tworzenia efektu spowoduje odwrócenie tego ustawienia (efekt będzie domyślnie tajny)."
+        "hint": "Domyślnie wyłączone. Efekty tworzone przez MG są wtedy widoczne jako zidentyfikowane.\n     Przytrzymaj Ctrl lub Alt podczas tworzenia efektu, aby odwrócić ustawienie i utworzyć efekt tajny (niezidentyfikowany)."
       },
       "quick-add-empty-effect": {
-        "name": "Szybkie dodanie pustego efektu",
-        "hint": "Utwórz nowy efekt niestandardowy z losową ikoną, zastosowany do aktualnie wybranego tokenu."
+        "name": "Szybko dodaj pusty efekt",
+        "hint": "Utwórz własny efekt z losową ikoną i zastosuj go do zaznaczonego tokenu"
       },
       "open-effect-sheet-shortcut": {
-        "name": "Skrót do karty efektów",
-        "hint": "Jeśli opcja nie jest wyłączona, można jej użyć do otwarcia karty efektu podczas tworzenia efektu improwizowanego oraz podczas korzystania z panelu efektów.",
+        "name": "Skrót do otwierania karty efektu",
+        "hint": "Po włączeniu skrótu możesz nim otwierać kartę efektu podczas tworzenia efektu improwizowanego oraz w panelu efektów.",
         "choice_shift_left_click": "Shift + lewy przycisk myszy",
         "choice_ctrl_left_click": "Ctrl + lewy przycisk myszy",
         "choice_disabled": "Wyłączone"
       },
       "notifications-for-expired-effects": {
-        "name": "Powiadomienia o wygasłych wydarzeniach",
-        "hint": "Efekty, które wygasają, będą wysyłać powiadomienie i wiadomość na czacie jako przypomnienie.",
+        "name": "Powiadomienia o wygaśnięciu efektów",
+        "hint": "Gdy efekt wygaśnie, otrzymasz przypomnienie w formie powiadomienia i wiadomości na czacie",
         "choice_all_effects": "Wszystkie efekty",
         "choice_only_unidentified": "Tylko tajne (niezidentyfikowane) efekty",
         "choice_disabled": "Wyłączone"
@@ -45,32 +45,32 @@
         "hint": "Jeśli powyższe powiadomienia są włączone, pokazuj je również dla efektów trwających jedną rundę (może to generować wiele wiadomości)"
       },
       "notifications-sound-for-expired-effects": {
-        "name": "Dźwięk powiadomienia o wygasłych wydarzeniach",
+        "name": "Dźwięk powiadomienia o wygaśnięciu efektu",
         "hint": "Jeśli powyższe powiadomienia są włączone, odtwórz dźwięk, gdy efekt wygaśnie."
       },
       "notifications-pause-for-expired-effects": {
-        "name": "Wstrzymaj upływ czasu do pierwszego wygasłego efektu",
+        "name": "Wstrzymaj przesuwanie czasu po wygaśnięciu pierwszego efektu",
         "hint": "Jeśli powyższe powiadomienia są włączone, przesuń czas tylko do chwili wygaśnięcia pierwszego efektu. W oknie dialogowym możesz kontynuować lub anulować dalsze przesuwanie czasu. Nie dotyczy walki."
       },
       "short-stage-badge": {
-        "name": "Skróć „Etap 2” do np. „[2/6]” w znacznikach stanu"
+        "name": "Na znacznikach efektów skracaj „Etap 2” np. do „[2/6]”"
       }
     },
-    "errorMultipleTokensCustomEffect": "Aby zastosować nowy efekt niestandardowy, należy wybrać jeden token.",
-    "errorNoTokensSelected": "Aby zastosować efekt, należy wybrać token(y).",
-    "errorItemNotFound": "Nie znaleziono przedmiotu w komunikacie PF2e.",
+    "errorMultipleTokensCustomEffect": "Aby zastosować nowy własny efekt, zaznacz dokładnie jeden token.",
+    "errorNoTokensSelected": "Aby zastosować efekt, zaznacz co najmniej jeden token.",
+    "errorItemNotFound": "Nie znaleziono przedmiotu w wiadomości PF2e.",
     "dialog": {
       "expiredEffects": {
-        "title": "Czas częściowo przesunięty do",
+        "title": "Przesunięto czas tylko do",
         "content": {
-          "header": "Czas częściowo upłynął i zatrzymał się, gdy efekty te wygasły:",
-          "message-time": "Zegar przesunął się tylko o",
-          "message-continue": "Czy chcesz kontynuować przesuwanie czasu dla pozostałych"
+          "header": "Wstrzymano przesuwanie czasu, gdy wygasły następujące efekty:",
+          "message-time": "Przesunięto czas tylko o",
+          "message-continue": "Czy przesunąć czas o pozostałe"
         },
         "buttons": {
-          "revertBack": "Powrót do poprzedniego czasu",
+          "revertBack": "Przywróć poprzedni czas",
           "stopHere": "Zatrzymaj tutaj",
-          "continueForward": "Kontynuuj dalej"
+          "continueForward": "Kontynuuj"
         }
       }
     },
