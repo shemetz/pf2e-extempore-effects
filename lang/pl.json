@@ -40,13 +40,17 @@
         "choice_only_unidentified": "Tylko tajne (niezidentyfikowane) efekty",
         "choice_disabled": "Wyłączone"
       },
+      "notifications-for-expired-effects-1-round": {
+        "name": "Powiadamiaj także o efektach trwających jedną rundę",
+        "hint": "Jeśli powyższe powiadomienia są włączone, pokazuj je również dla efektów trwających jedną rundę (może to generować wiele wiadomości)"
+      },
       "notifications-sound-for-expired-effects": {
         "name": "Dźwięk powiadomienia o wygasłych wydarzeniach",
-        "hint": "Odtwórz dźwięk, gdy efekt wygaśnie, a powiadomienia są włączone."
+        "hint": "Jeśli powyższe powiadomienia są włączone, odtwórz dźwięk, gdy efekt wygaśnie."
       },
       "notifications-pause-for-expired-effects": {
         "name": "Wstrzymaj upływ czasu do pierwszego wygasłego efektu",
-        "hint": "Ustaw zegar tylko do pierwszego powiadomienia o wygaśnięciu efektu i wyświetl okno dialogowe, aby kontynuować lub anulować ustawianie zegara."
+        "hint": "Jeśli powyższe powiadomienia są włączone, przesuń czas tylko do chwili wygaśnięcia pierwszego efektu. W oknie dialogowym możesz kontynuować lub anulować dalsze przesuwanie czasu. Nie dotyczy walki."
       },
       "short-stage-badge": {
         "name": "Skróć „Etap 2” do np. „[2/6]” w znacznikach stanu"
